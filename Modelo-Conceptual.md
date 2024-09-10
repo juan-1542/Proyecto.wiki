@@ -1,0 +1,1 @@
+![Gg - Página 3](https://github.com/user-attachments/assets/37f0e9ea-7d1a-46e0-bc65-a73b47fb03f9)d)
