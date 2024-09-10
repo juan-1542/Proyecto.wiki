@@ -1,5 +1,5 @@
 
-| Requerimientos         | Descripción          | 
+| Requerimientos  | Descripción      | 
 |                 |                  |
 | -------------   | ---------------- | 
 |                 |                  | 
