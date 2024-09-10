@@ -1,2 +1,6 @@
 
-| Requerimiento   | Correo        |  Rol |
+| Requerimiento   | Descripción      | 
+| -------------   | ---------------- | 
+|                 |                  | 
+|                 |                  | 
+|                 |                  | 
