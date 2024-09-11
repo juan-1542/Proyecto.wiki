@@ -1,7 +1,7 @@
 
 | Requerimientos  | Descripción      | 
 | -------------   | ---------------- | 
-| Gestión de Inventarios                |                  | 
+| CU01                |                  | 
 | Gestión de Pedidos                 |                  | 
 | Operaciones de Importación                |                  | 
 |Ventas y Atención al Cliente            |                |
