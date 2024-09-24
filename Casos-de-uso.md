@@ -6,4 +6,4 @@
 | [CU03](CU03)  |   Emisión de facturas           | Baja |  
 | [CU04](CU04)  |   Gestión de proveedores        | Alta |
 | [CU05](CU05)  |   Consulta disponibilidad       | Media| 
-| [CU06](CU06)  |          | | 
+| [CU06](CU06)  |   Pago en linea                 | Alta | 
