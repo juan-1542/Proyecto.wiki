@@ -7,5 +7,3 @@
 | [CU04](CU04)  |   Gestión de proveedores        | Alta |
 | [CU05](CU05)  |   Consulta disponibilidad       | Media| 
 | [CU06](CU06)  |          | | 
-| [CU07](CU07)  |          | | 
-| [CU08](CU08)  |          | | 
