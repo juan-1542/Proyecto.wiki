@@ -23,5 +23,7 @@
 * Integración con servicios externos.
 * Verificar disponibilidad, escalabilidad y usabilidad.
 
+A continuación el plan de pruebas
+
 
 https://drive.google.com/file/d/1-hRPSLn3BWP7C8BI6DJNjHJhfkk8eDid/view?usp=drive_link
