@@ -25,6 +25,8 @@
 
 A continuación el plan de pruebas
 
-[Plan de Pruebas.pdf](https://github.com/user-attachments/files/17387328/Plan.de.Pruebas.pdf)
+[Plan.de.Pruebas (1).pdf](https://github.com/user-attachments/files/17883110/Plan.de.Pruebas.1.pdf)
+
+
 
 
